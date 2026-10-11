@@ -1,0 +1,17 @@
+{
+  "name": "12-crypto-trading-journal",
+  "version": "1.0.0",
+  "description": "Local trading journal with CSV export",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "add": "node src/index.js add",
+    "list": "node src/index.js list",
+    "stats": "node src/index.js stats",
+    "export": "node src/index.js export"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
